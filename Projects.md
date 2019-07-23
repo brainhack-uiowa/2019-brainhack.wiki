@@ -30,3 +30,9 @@ A variety of things could be worked on:
 - test users
 
 See the [issues page](https://github.com/HBClab/NiBetaSeries/issues) for a full listing of things that could be worked on.
+
+## connecting genetics to imaging data: James Kent
+
+[BIDS Extension Proposal 018](https://docs.google.com/document/d/1uRkgyzESLKuGjXi98Z97Wh6vt-iLN5nOAb9TG16CjUs/edit)
+- Find data that fit this description, attempt to use the current standard to organize the data the proposed way
+- Suggest changes to improve usability
