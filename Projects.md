@@ -19,3 +19,14 @@ I would like to adapt mriqc and fmriprep to run with pig anatomical template, an
 ## -Omics Analysis: Maria Noterman
 
 How to organize, normalize, and analyze data from omics level datasets (ie; proteomics, metabolomics, transcriptomics)
+
+## NiBetaSeries: task related correlations: James Kent
+
+NiBetaSeries is BIDS-compatible application that calculates betaseries correlations. In brief, a beta coefficient (i.e. parameter estimate) is calculated for each trial (or event) resulting in a series of betas that can be used to correlate regions of interest with each other.
+A variety of things could be worked on:
+- Least Squares All 
+- Renaming outputs to match BIDS
+- fixing spelling/errors in documentation
+- test users
+
+See the [issues page](https://github.com/HBClab/NiBetaSeries/issues) for a full listing of things that could be worked on.
